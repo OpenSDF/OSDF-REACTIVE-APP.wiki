@@ -1,5 +1,5 @@
 ## 
-In this example, we will show you how can you use *osdf-reactive* application to configure a leaf-spine network topology and route different types of traffic between a set of end hosts which belong to the same subnet as follows:
+In this example, we will show you how can you use *osdf-reactive* application to configure a leaf-spine network topology as we illustrate in Figure 1  and route different types of traffic between a set of end hosts which belong to the same subnet as follows:
 
 1. First change the current directory to  the *example1* directory using the following command:
     
