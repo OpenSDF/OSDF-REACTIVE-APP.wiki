@@ -1,7 +1,7 @@
 ## 
 This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/wiki/Intra-site-routing-%28Example-1%29) except we would like to add some constraints to route web traffic through a specific path. 
 
-![Figure 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/blob/master/images/example1_siteA.png)
+![Figure 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/blob/master/images/example2_siteA_web.png)
 
 
 
