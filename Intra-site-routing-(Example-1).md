@@ -4,6 +4,7 @@ In this example, we will show you how can you use *OSDF* application to configur
 ![Figure 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/blob/master/images/example1_siteA.png)
 
 
+
 1. First change the current directory to  the *example1* directory using the following command:
     
   - *cd  OSDF-REACTIVE-APP/osdf-reactive/src/main/java/org/osdfreactive/tools/mininet/example1*
