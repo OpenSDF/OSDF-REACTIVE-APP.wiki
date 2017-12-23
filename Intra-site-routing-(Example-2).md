@@ -1,0 +1,1 @@
+This example is very similar to [Intra-site routing (Example 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/wiki/Intra-site-routing-%28Example-1%29) except we add some constraints to the network polices to route different types of traffic via specific network switches. 
