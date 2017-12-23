@@ -17,13 +17,13 @@ This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REAC
 3- Deactivate onos reactive forwarding application using the following command:
    - *app deactivate org.onosproject.fwd*
 
-4- Suppose we want to configure the given network based on the following high level network polices:
+4- Suppose we want to configure the given network based on the following high level network policy:
    - *route web traffic in siteA  via of:0000000000000191 using priority 100*
 
    To do so, we should execute the following commands from onos cli:
-   - *intra-route -a WEB -region siteA -p 100 policy2*
+   - *intra-route -a WEB -region siteA -p 100 -psa ON_DEMAND --via of:0000000000000191/1  policy2*
 
-5- After the above steps, two hosts should be able to ping each other and send web traffic to each other. 
+5- After the above steps, two hosts should be send web traffic to each other and the web traffic will routed through of:0000000000000191. 
 
 6- For the testing purposes, you can use *iperf* from mininet command line to send TCP traffic on port 80 between two end hosts as follows:
   - *xterm h1*
