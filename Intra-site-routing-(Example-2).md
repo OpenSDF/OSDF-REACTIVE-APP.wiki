@@ -18,7 +18,7 @@ This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REAC
    - *app deactivate org.onosproject.fwd*
 
 4- Suppose we want to configure the given network based on the following high level network polices:
-   - *route web traffic in siteA  using priority 100*
+   - *route web traffic in siteA  via of:0000000000000191 using priority 100*
 
    To do so, we should execute the following commands from onos cli:
    - *intra-route -a WEB -region siteA -p 100 policy2*
