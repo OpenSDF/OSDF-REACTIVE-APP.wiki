@@ -20,4 +20,5 @@ In this example, we will show you how can you use osdf-reactive application to c
    - intra-route -a PING -region siteA policy1
    - intra-route -a WEB -region siteA -p 100 policy2
 
-5- 
+5- After the above steps, two hosts should be able to ping each other and send web traffic to each other. 
+
