@@ -18,11 +18,9 @@ This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REAC
    - *app deactivate org.onosproject.fwd*
 
 4- Suppose we want to configure the given network based on the following high level network polices:
-   - *route ping traffic in siteA  using the default priority*
    - *route web traffic in siteA  using priority 100*
 
    To do so, we should execute the following commands from onos cli:
-   - *intra-route -a PING -region siteA policy1*
    - *intra-route -a WEB -region siteA -p 100 policy2*
 
 5- After the above steps, two hosts should be able to ping each other and send web traffic to each other. 
