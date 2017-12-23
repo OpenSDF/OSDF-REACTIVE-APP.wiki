@@ -22,7 +22,7 @@ This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REAC
 
    To do so, we should execute the following commands from onos cli:
    - *intra-route -a WEB -region siteA -p 100 -psa ON_DEMAND --via of:0000000000000191/1  policy1*
-      - **Note**: **psa** option specifies path selection algorithm which is ON_DEMAND here to route a traffic through 
+      - **Note**: **psa** option specifies path selection algorithm which is ON_DEMAND here to route a specific traffic through 
          a set of network switches.  
 
 5- After the above steps, two hosts should be able send web traffic to each other and the web traffic will routed through of:0000000000000191. 
