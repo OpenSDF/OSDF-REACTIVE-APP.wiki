@@ -9,6 +9,9 @@ In this example, we will show you how can you use osdf-reactive application to c
    - **leafspineregions.sh**
    - **sudo python config.py** 
 
+3- Deactivate onos reactive forwarding application using the following command:
+   - app deactivate org.onosproject.fwd
+
 3- Suppose we want to configure the given network based on the following high level network polices:
    - route ping traffic in siteA  using the default priority
    - route web traffic in siteA  using priority 100 
