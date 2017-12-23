@@ -22,3 +22,8 @@ In this example, we will show you how can you use osdf-reactive application to c
 
 5- After the above steps, two hosts should be able to ping each other and send web traffic to each other. 
 
+6- For testing purposes, you can use iperf from mininet cli to send web traffic between two end hosts as follows:
+   - xterm h1
+   - xterm h4
+   - From h1 terminal: sudo iperf3 -s -p 80
+   - From h4 terminal: iperf3 -c 10.0.0.1 -t 100 -i 1 -p 80 
