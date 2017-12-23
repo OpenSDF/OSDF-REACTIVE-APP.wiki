@@ -12,6 +12,7 @@ In this example, we will show you how can you use osdf-reactive application to c
 3- Suppose we want to configure the given network based on the following high level network polices:
    - route ping traffic in siteA  using the default priority
    - route web traffic in siteA  using priority 100 
+
    To do so, we should execute the following commands from onos cli:
    - intra-route -a PING -region siteA policy1
    - intra-route -a WEB -region siteA -p 100 policy2
