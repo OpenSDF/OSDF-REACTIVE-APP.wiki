@@ -27,7 +27,7 @@ In this example, we will show you how can you use *OSDF* application to configur
 
 5- After the above steps, two hosts should be able to ping each other and send web traffic to each other. 
 
-6- For the testing purposes, you can use iperf from mininet cli to send web traffic between two end hosts as follows:
+6- For the testing purposes, you can use *iperf* from mininet command line to send web traffic between two end hosts as follows:
   - *xterm h1*
   - *xterm h4*
   - *From h1 terminal: sudo iperf3 -s -p 80*
