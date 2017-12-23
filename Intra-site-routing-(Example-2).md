@@ -21,9 +21,11 @@ This example is very similar to [Example 1](https://github.com/OpenSDF/OSDF-REAC
    - *route web traffic in siteA  via of:0000000000000191 using priority 100*
 
    To do so, we should execute the following commands from onos cli:
-   - *intra-route -a WEB -region siteA -p 100 -psa ON_DEMAND --via of:0000000000000191/1  policy2*
+   - *intra-route -a WEB -region siteA -p 100 -psa ON_DEMAND --via of:0000000000000191/1  policy1*
+      - **Note**: **psa** option specifies path selection algorithm which is ON_DEMAND here to route a traffic through 
+         a set of network switches.  
 
-5- After the above steps, two hosts should be send web traffic to each other and the web traffic will routed through of:0000000000000191. 
+5- After the above steps, two hosts should be able send web traffic to each other and the web traffic will routed through of:0000000000000191. 
 
 6- For the testing purposes, you can use *iperf* from mininet command line to send TCP traffic on port 80 between two end hosts as follows:
   - *xterm h1*
