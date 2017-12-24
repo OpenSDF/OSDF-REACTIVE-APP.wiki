@@ -5,5 +5,7 @@ In this example we will show you how can you use OSDF to route different types o
 1. Suppose we want to configure the network based on the following high level network polices: 
 
 *route ping traffic in siteA using the default priority*
+
 *route ping traffic in siteB using the default priority*
+
 *route ping traffic in siteC using the default priority*
