@@ -5,3 +5,5 @@ Using SDN to configure and control a multi-site network involves writing code th
   - Devise a system that can run management applications analogous to the way a conventional operating system runs processes. Just as a conventional process uses services provided by its operating system, a network management application will use services provided by our system.
   - Design and develop a hybrid approach that allows programmers to specify network configurations both proactively, by deriving configuration rules from high-level network policies, and reactively, by modifying the configuration as flows and conditions change.
 
+![Figure 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/blob/master/images/architecture.png)
+
