@@ -9,3 +9,7 @@ In this example we will show you how can you use OSDF to route different types o
    - *route ping traffic in siteB using the default priority*
 
    - *route ping traffic in siteC using the default priority*
+   
+   - *route web traffic between sites A and B using the default priority*
+
+   - *route video streaming traffic between sites B and C using the default priority*. 
