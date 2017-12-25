@@ -2,7 +2,8 @@
 In this example we will show you how can you use OSDF to route different types of traffic between multiple regions which belong to different subnets. Suppose the network topology that we illustrate here: 
 ![Figure 1](https://github.com/OpenSDF/OSDF-REACTIVE-APP/blob/master/images/example3.png)
 
-1. Suppose we want to configure the network based on the following high level network polices: 
+
+Suppose we want to configure the network based on the following high level network polices: 
 
    - *route ping traffic in siteA using the default priority*
 
@@ -13,3 +14,20 @@ In this example we will show you how can you use OSDF to route different types o
    - *route web traffic between sites A and B using the default priority*
 
    - *route video streaming traffic between sites B and C using the default priority*. 
+
+To achieve the above goal, we should do the following steps: 
+
+1. First change the current directory to  the *example1* directory using the following command:
+    
+  - *cd  OSDF-REACTIVE-APP/osdf-reactive/src/main/java/org/osdfreactive/tools/mininet/example3*
+
+2. Execute the following scripts from two separate terminals to setup a mininet simulation scenario, define required regions, post configuration details, and enter the polices into the system. 
+   - *sudo python example3.py*
+   - *regions.sh*
+   - *sudo python config.py*
+   - *sudo python polices.sh*
+  
+
+
+
+
