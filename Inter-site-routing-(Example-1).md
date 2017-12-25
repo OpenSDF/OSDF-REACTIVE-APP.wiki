@@ -27,7 +27,7 @@ To achieve the above goal, we should do the following steps:
    - *sudo python config.py*
    - *sudo python polices.sh*
 
-3. After the above steps, we need to run ping between the end hosts in each region to let the controller detects them. After that we should be able to route web and video streaming traffic between the regions based on the above polices. 
+3. After the above steps, we need to run ping between the end hosts in each region to let the controller detects them (i.e. The controller needs to know about MAC address of the end hosts to do destination MAC address rewriting for inter domain routing operation) . Then, we should be able to route web and video streaming traffic between the regions based on the above polices. 
   
 
 
