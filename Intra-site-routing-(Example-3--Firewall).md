@@ -27,4 +27,4 @@ To achieve the above goal, we should do the following steps:
    - *sudo python config.py*
    - *sudo python polices.sh*
 
-3. After the above steps, only H1 and H2 should be able to ping each other and H3 and H4 should be able to send web traffic to each other. 
+3. After the above steps, just H1 and H2 should be able to ping each other and H3 and H4 should be able to send web traffic to each other. 
