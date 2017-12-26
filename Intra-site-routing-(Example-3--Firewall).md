@@ -5,7 +5,7 @@ In this example, we will show you that how can you use OSDF to enforce an access
 
 Suppose we want to configure the network to enforce the following access control policy between the hosts: 
 
-| | H1 | H2 | H3 |
-| ----| ---|---|
-| Content Cell  | Content Cell  ||
-| Content Cell  | Content Cell  ||
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
