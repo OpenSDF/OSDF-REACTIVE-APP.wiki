@@ -9,5 +9,5 @@ Suppose we want to configure the network to enforce the following access control
 | ------------- | ------------- |--------------|-----------|-----------|
 | 10.0.0.1      | NONE          | PING         |  DENY     |    DENY   |
 | 10.0.0.2      | PING          | NONE         |  DENY     |    DENY   |
-| 10.0.0.3      | DENY          | DENY         |  NONE     |    DENY   |
+| 10.0.0.3      | DENY          | DENY         |  NONE     |    WEB    |
 | 10.0.0.4      | DENY          | DENY         |   WEB     |    NONE   |
