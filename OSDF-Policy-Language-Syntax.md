@@ -9,6 +9,6 @@ where:
 - #### Priority (P) ∈ N
 - #### Source Region (SR) ∈ List of Regions
 - #### Destination Region (DR) ∈ List of Regions
-- #### Address Space Condition (ASC) ∈ List of hosts and network devices (i.e path constraints)
+- #### Address Space Condition (ASC) ∈ List of hosts and network devices (i.e. path constraints)
 
 
