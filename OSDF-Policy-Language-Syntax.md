@@ -1,7 +1,7 @@
 ## 
 The syntax of OSDF policy language is defined as follows: 
 
-- ###_ Policy ::= OP, APP, P|φ, SR, DR, ASC|φ_
+- ### Policy ::= OP, APP, P|φ, SR, DR, ASC|φ
 
 where:
 - #### Operation (OP) ∈ High level network operation services (e.g intra-site-routing, inter-site-routing).
