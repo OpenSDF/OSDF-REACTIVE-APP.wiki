@@ -21,7 +21,7 @@ To achieve the above goal, we should do the following steps:
     
   - *cd  OSDF-REACTIVE-APP/osdf-reactive/src/main/java/org/osdfreactive/tools/mininet/example4*
 
-2. Execute the following scripts from two separate terminals to setup a mininet simulation scenario, define required regions, post configuration details, and enter the polices into the system. 
+2. Execute the following scripts from two separate terminals to setup a mininet simulation scenario, define required region, post configuration details, and enter the polices into the system. 
    - *sudo python example4.py*
    - *regions.sh*
    - *sudo python config.py*
