@@ -6,3 +6,4 @@ The syntax of OSDF policy language is defined as follows:
 where:
 - #### Operation (OP) ∈ High level network operation services (e.g intra-site-routing, inter-site-routing).
 - #### Applications (APP) ∈ List of applications (e.g, web, video streaming, ping, etc)
+- #### Priority (P) ∈ N
