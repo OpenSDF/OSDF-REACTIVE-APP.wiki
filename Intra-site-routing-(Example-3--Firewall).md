@@ -15,5 +15,16 @@ In this example, we will show you that how can you use OSDF to enforce an access
 2. To enforce the above access control policy, we should define the following high level polices: 
    - Route PING traffic in siteA between H1 and H2 using the default priority. 
    - Route WEB traffic in siteA between H3 and H4 using the default priority. 
+To achieve the above goal, we should do the following steps: 
 
-3- 
+1. First change the current directory to  the *example1* directory using the following command:
+    
+  - *cd  OSDF-REACTIVE-APP/osdf-reactive/src/main/java/org/osdfreactive/tools/mininet/example4*
+
+2. Execute the following scripts from two separate terminals to setup a mininet simulation scenario, define required regions, post configuration details, and enter the polices into the system. 
+   - *sudo python example4.py*
+   - *regions.sh*
+   - *sudo python config.py*
+   - *sudo python polices.sh*
+
+3. After the above steps, only H1 and H2 should be able to ping each other and H3 and H4 should be able to send web traffic to each other. 
